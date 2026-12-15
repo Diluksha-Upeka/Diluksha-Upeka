@@ -12,7 +12,7 @@ Final-year Computer Engineering student at the **University of Ruhuna**, buildin
 - Researching Graph Neural Networks + blockchain for vehicular networks (SDVNs)
 - Open to collaborate on AI/ML research, computer vision, and open source
 
-> **Open to AI / ML Engineer roles** — LLM orchestration, RAG pipelines, and agentic AI. [Let's talk →](mailto:dilukshaupeka@gmail.com)
+> **Open to AI / ML Engineer roles** - LLM orchestration, RAG pipelines, and agentic AI. [Let's talk →](mailto:dilukshaupeka@gmail.com)
 
 ---
 
